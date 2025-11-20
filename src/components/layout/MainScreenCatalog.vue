@@ -132,6 +132,7 @@
     transition: width 0.3s ease;
 
     &__status-filter{
+      color: var(--main-gray-text);
       width: 100%;
       display: flex;
       justify-content: space-between;
